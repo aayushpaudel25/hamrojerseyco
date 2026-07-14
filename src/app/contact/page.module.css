@@ -1,0 +1,47 @@
+.page { padding-top: 140px; padding-bottom: 96px; }
+.header { text-align: center; margin-bottom: 64px; }
+
+.contactLayout { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: start; }
+
+.formCard { background: var(--color-card-bg); border: 1px solid var(--color-card-border); border-radius: var(--radius-xl); padding: 40px; }
+.formTitle { font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 0.05em; margin-bottom: 24px; }
+.form { display: flex; flex-direction: column; gap: 16px; }
+.formRow { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.textarea { resize: vertical; min-height: 120px; }
+
+.infoSection { display: flex; flex-direction: column; gap: 20px; }
+.infoCard, .socialsCard { background: var(--color-card-bg); border: 1px solid var(--color-card-border); border-radius: var(--radius-xl); padding: 32px; }
+.infoTitle { font-family: var(--font-heading); font-size: 1.1rem; letter-spacing: 0.05em; margin-bottom: 20px; }
+
+.infoItems { display: flex; flex-direction: column; gap: 16px; }
+.infoItem {
+  display: flex; align-items: center; gap: 16px; padding: 12px;
+  border-radius: var(--radius-md); transition: background var(--transition-fast);
+}
+.infoItem:hover { background: var(--color-surface); }
+.infoIcon { width: 44px; height: 44px; border-radius: var(--radius-md); background: var(--color-surface); display: flex; align-items: center; justify-content: center; color: var(--color-gold); flex-shrink: 0; }
+.infoLabel { font-size: 0.75rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.infoValue { font-size: 0.95rem; font-weight: 500; }
+
+.socialLinks { display: flex; flex-direction: column; gap: 8px; }
+.socialLink {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+  background: var(--color-surface); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md); font-size: 0.9rem; font-weight: 500;
+  color: var(--color-text-muted); transition: all var(--transition-fast);
+}
+.socialLink:hover { color: var(--color-gold); border-color: var(--color-gold); background: var(--color-surface-hover); transform: translateX(4px); }
+
+.mapCard { border-radius: var(--radius-xl); overflow: hidden; }
+.mapPlaceholder {
+  height: 200px; background: var(--color-surface); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .contactLayout { grid-template-columns: 1fr; }
+  .formRow { grid-template-columns: 1fr; }
+}

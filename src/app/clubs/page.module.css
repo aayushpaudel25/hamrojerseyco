@@ -1,0 +1,125 @@
+.page {
+  padding-top: 80px;
+}
+
+.hero {
+  padding: 80px 0 40px;
+  text-align: center;
+}
+
+.heroDesc {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 500px;
+  margin: 16px auto 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 24px;
+}
+
+.clubCard {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-card-border);
+  overflow: hidden;
+  transition: all var(--transition-base);
+  min-height: 200px;
+}
+
+.clubCard:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--shadow-xl);
+}
+
+.cardWatermark {
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-heading);
+  font-size: 6rem;
+  color: rgba(255, 255, 255, 0.04);
+  pointer-events: none;
+  white-space: nowrap;
+  letter-spacing: 0.05em;
+}
+
+.cardJersey {
+  flex-shrink: 0;
+  width: 120px;
+}
+
+.jersey {
+  width: 100%;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+  transition: transform var(--transition-spring);
+}
+
+.clubCard:hover .jersey {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.cardInfo {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.cardName {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.cardMotto {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.cardMeta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.cardArrow {
+  font-size: 1.5rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.clubCard:hover .cardArrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .clubCard {
+    padding: 24px;
+  }
+  
+  .cardJersey {
+    width: 90px;
+  }
+  
+  .cardName {
+    font-size: 1.5rem;
+  }
+}

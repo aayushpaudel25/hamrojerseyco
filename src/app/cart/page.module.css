@@ -1,0 +1,96 @@
+.page { padding-top: 120px; padding-bottom: 96px; }
+.emptyCart { padding: 200px 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; padding-top: 160px; }
+.backLink { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 24px; transition: color var(--transition-fast); }
+.backLink:hover { color: var(--color-gold); }
+
+.cartLayout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: start; }
+
+.itemsList { display: flex; flex-direction: column; gap: 16px; }
+
+.cartItem {
+  display: flex; align-items: center; gap: 20px;
+  background: var(--color-card-bg); border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg); padding: 20px;
+  transition: border-color var(--transition-fast);
+}
+.cartItem:hover { border-color: var(--color-accent); }
+
+.itemImage {
+  width: 100px; height: 100px; flex-shrink: 0;
+  background: var(--gradient-subtle); border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+}
+
+.itemInfo { flex: 1; }
+.itemName { font-weight: 600; font-size: 1rem; margin-bottom: 4px; }
+.itemMeta { font-size: 0.8rem; color: var(--color-text-muted); margin-bottom: 4px; }
+.itemPrice { font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-gold); }
+
+.itemActions { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+.quantityControl {
+  display: flex; align-items: center; border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md); overflow: hidden;
+}
+.qtyBtn {
+  width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;
+  background: var(--color-surface); color: var(--color-text-muted); cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.qtyBtn:hover { background: var(--color-surface-hover); color: var(--color-text); }
+.qtyValue { width: 36px; text-align: center; font-weight: 600; font-size: 0.9rem; }
+
+.itemTotal { font-weight: 600; font-size: 0.95rem; }
+
+.removeBtn {
+  color: var(--color-text-muted); padding: 6px; border-radius: var(--radius-full);
+  cursor: pointer; transition: all var(--transition-fast);
+}
+.removeBtn:hover { color: var(--color-error); background: rgba(239,68,68,0.1); }
+
+.summary { position: sticky; top: 100px; }
+
+.summaryCard {
+  background: var(--color-card-bg); border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-xl); padding: 32px;
+}
+
+.summaryTitle { font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 0.05em; margin-bottom: 24px; }
+
+.couponSection { margin-bottom: 24px; }
+.couponForm { display: flex; gap: 8px; }
+.couponInput {
+  flex: 1; padding: 10px 14px; background: var(--color-surface);
+  border: 1px solid var(--glass-border); border-radius: var(--radius-md);
+  color: var(--color-text); font-size: 0.85rem; outline: none;
+}
+.couponInput::placeholder { color: var(--color-text-muted); }
+.couponBtn {
+  padding: 10px 18px; background: var(--color-surface-hover);
+  border: 1px solid var(--glass-border); border-radius: var(--radius-md);
+  font-size: 0.85rem; font-weight: 600; cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.couponBtn:hover { background: var(--color-accent); border-color: var(--color-accent); }
+.couponApplied {
+  display: flex; align-items: center; gap: 8px; padding: 10px 14px;
+  background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3);
+  border-radius: var(--radius-md); font-size: 0.85rem; color: var(--color-success);
+}
+.couponRemove { margin-left: auto; font-size: 1.2rem; cursor: pointer; color: var(--color-text-muted); }
+.couponError { font-size: 0.8rem; color: var(--color-error); margin-top: 8px; }
+
+.summaryLines { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.summaryLine { display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--color-text-muted); }
+.discount { color: var(--color-success); }
+.totalLine { border-top: 1px solid var(--glass-border); padding-top: 12px; color: var(--color-text); font-weight: 600; }
+.grandTotal { font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-gold); }
+
+@media (max-width: 1024px) {
+  .cartLayout { grid-template-columns: 1fr; }
+  .summary { position: static; }
+}
+@media (max-width: 640px) {
+  .cartItem { flex-direction: column; text-align: center; }
+  .itemActions { align-items: center; width: 100%; }
+}

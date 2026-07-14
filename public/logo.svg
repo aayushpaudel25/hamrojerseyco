@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- H + Mountain Crest Icon -->
+  <g transform="translate(0, 5)">
+    <!-- Shield/Crest outline -->
+    <path d="M25 2 L45 2 L48 8 L48 35 L35 48 L25 48 L12 35 L12 8 Z" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+    <!-- Mountain peaks -->
+    <path d="M16 14 L22 6 L25 10 L28 4 L31 10 L34 6 L38 12 L44 14" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- H letterform -->
+    <path d="M20 18 L20 36 M20 27 L40 27 M40 18 L40 36" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Football/soccer subtle element -->
+    <circle cx="30" cy="42" r="3" fill="none" stroke="#D4AF37" stroke-width="0.8"/>
+    <path d="M28.5 40.5 L30 42 L31.5 40.5 M28.5 43.5 L30 42 L31.5 43.5" stroke="#D4AF37" stroke-width="0.5"/>
+    <!-- V-notch at bottom of crest -->
+    <path d="M27 48 L30 44 L33 48" fill="none" stroke="#D4AF37" stroke-width="1"/>
+  </g>
+  <!-- Brand Name -->
+  <text x="60" y="28" font-family="'Bebas Neue', 'Impact', sans-serif" font-size="22" fill="#D4AF37" letter-spacing="3" font-weight="400">HAMRO</text>
+  <text x="60" y="45" font-family="'Inter', sans-serif" font-size="10" fill="#D4AF37" letter-spacing="5" font-weight="300">JERSEY CO.</text>
+  <!-- Decorative lines -->
+  <line x1="60" y1="31" x2="130" y2="31" stroke="#D4AF37" stroke-width="0.5" opacity="0.5"/>
+</svg>
