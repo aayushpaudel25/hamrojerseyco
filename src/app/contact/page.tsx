@@ -3,10 +3,10 @@
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
 
 const InstagramIcon = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>
 );
 const FacebookIcon = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg>
 );
 import AnimatedSection from '@/components/AnimatedSection';
 import styles from './page.module.css';
@@ -62,14 +62,14 @@ export default function ContactPage() {
               <div className={styles.infoCard}>
                 <h3 className={styles.infoTitle}>Contact Information</h3>
                 <div className={styles.infoItems}>
-                  <a href="https://wa.me/9779800000000" className={styles.infoItem} target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/917676012912" className={styles.infoItem} target="_blank" rel="noopener noreferrer">
                     <div className={styles.infoIcon}><Phone size={20} /></div>
                     <div>
                       <p className={styles.infoLabel}>WhatsApp / Phone</p>
                       <p className={styles.infoValue}>+977 9800000000</p>
                     </div>
                   </a>
-                  <a href="mailto:hello@hamrojerseyco.com" className={styles.infoItem}>
+                  <a href="mailto:hamro.jerseyco@gmail.com" className={styles.infoItem}>
                     <div className={styles.infoIcon}><Mail size={20} /></div>
                     <div>
                       <p className={styles.infoLabel}>Email</p>
@@ -80,7 +80,7 @@ export default function ContactPage() {
                     <div className={styles.infoIcon}><MapPin size={20} /></div>
                     <div>
                       <p className={styles.infoLabel}>Location</p>
-                      <p className={styles.infoValue}>Thamel, Kathmandu, Nepal</p>
+                      <p className={styles.infoValue}>Hattiban, Lalitpur, Nepal</p>
                     </div>
                   </div>
                 </div>
@@ -92,7 +92,7 @@ export default function ContactPage() {
                   {[
                     { icon: <InstagramIcon />, label: 'Instagram', href: 'https://instagram.com/hamrojerseyco' },
                     { icon: <FacebookIcon />, label: 'Facebook', href: 'https://facebook.com/hamrojerseyco' },
-                    { icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.51a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.71a8.16 8.16 0 004.76 1.52v-3.4a4.85 4.85 0 01-1-.14z"/></svg>, label: 'TikTok', href: 'https://tiktok.com/@hamrojerseyco' },
+                    { icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.51a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.71a8.16 8.16 0 004.76 1.52v-3.4a4.85 4.85 0 01-1-.14z" /></svg>, label: 'TikTok', href: 'https://tiktok.com/@hamrojerseyco' },
                   ].map((social, i) => (
                     <a key={i} href={social.href} target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
                       {social.icon}
